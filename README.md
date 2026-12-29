@@ -164,4 +164,4 @@ npm test
 
 ---
 
-[全部开源项目](https://github.com/129kkkl/workspace-catalog) · [贡献指南](CONTRIBUTING.md) · [安全报告](SECURITY.md)
+[全部公开仓库](https://github.com/129kkkl?tab=repositories) · [贡献指南](CONTRIBUTING.md) · [安全报告](SECURITY.md)
